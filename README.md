@@ -2,6 +2,8 @@
 
 A modern weather application built with **React, Redux Toolkit, and Material UI**, supporting multi-language (Arabic 🇸🇦 / English 🇺🇸) and real-time weather data.
 
+🔗 **Live demo:** https://abdullahbdour.github.io/react-weather-app/
+
 ---
 
 ## 📌 Features
@@ -53,8 +55,8 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/weather-app.git
-cd weather-app
+git clone https://github.com/AbdullahBdour/react-weather-app.git
+cd react-weather-app
 ```
 
 Install dependencies:
@@ -63,10 +65,10 @@ Install dependencies:
 npm install
 ```
 
-Create a `.env` file in the root directory:
+Create a `.env` file in the root directory. `VITE_WEATHER_API_KEY` holds the **full request URL** (including your API key), because the app calls it directly:
 
 ```env
-VITE_WEATHER_API_KEY=YOUR_API_URL
+VITE_WEATHER_API_KEY=https://api.openweathermap.org/data/2.5/weather?q=Amman&appid=YOUR_API_KEY&units=metric
 ```
 
 Run the app locally:
@@ -113,5 +115,3 @@ Language can be toggled dynamically from the UI.
 * Make sure to add your API key in `.env`
 * Do NOT upload your `.env` file to GitHub
 
----
----
