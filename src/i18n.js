@@ -12,6 +12,11 @@ i18n
     fallbackLng: "en",
     debug: false,
 
+    // Load translations relative to the app's base path (works on GitHub Pages)
+    backend: {
+      loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}/{{ns}}.json`,
+    },
+
     interpolation: {
       escapeValue: false,
     },
